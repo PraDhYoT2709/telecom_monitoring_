@@ -1,0 +1,33 @@
+test_seed_query_and_advance (test_monitor.DatabaseTests.test_seed_query_and_advance) ... ok
+test_fault_rules (test_monitor.RuleTests.test_fault_rules) ... ok
+test_healthy (test_monitor.RuleTests.test_healthy) ... ok
+test_invalid_sample (test_monitor.RuleTests.test_invalid_sample) ... ok
+test_isolated_metric (test_monitor.RuleTests.test_isolated_metric) ... ok
+test_multi_fault (test_monitor.RuleTests.test_multi_fault) ... ok
+test_offline_precedence (test_monitor.RuleTests.test_offline_precedence) ... ok
+test_threshold_equality (test_monitor.RuleTests.test_threshold_equality) ... ok
+test_reproducible (test_monitor.SimulationTests.test_reproducible) ... ok
+test_showcase (test_monitor.SimulationTests.test_showcase) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.022s
+
+OK
+Exported 50 site rows and 7 alerts to data
+Synthetic binary detection only: 36,000 expected site-hours
+TP=1610 FP=60 FN=0 TN=34330
+Precision=0.964 Recall=1.000 F1=0.982
+Class-specific recall (matching injected fault among all predicted alerts):
+  Congestion: 279/279 (100.0%)
+  Handover issue: 252/252 (100.0%)
+  Interference: 269/269 (100.0%)
+  Poor coverage: 274/274 (100.0%)
+  Radio link degradation: 261/261 (100.0%)
+  Site / telemetry outage: 275/275 (100.0%)
+These results are not real-world validation: injected faults intentionally follow demo rules.
+
+Additional checks: all Python source compiled successfully. The Streamlit/Plotly UI
+could not be launched in the build environment because their packages were
+unavailable and dependency installation was blocked. Run the documented quick
+start locally to verify the UI. The CLI, simulator, rule engine and SQLite tests
+were executed successfully with installed dependencies.

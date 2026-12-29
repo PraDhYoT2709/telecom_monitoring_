@@ -1,0 +1,8 @@
+site_id,ts,region,fault,severity,evidence,recommended_action
+CELL-001,2026-12-29 23:00,North,Poor coverage,Critical,RSRP -122.1 dBm < -110 dBm,"Inspect antenna tilt, coverage and RF path."
+CELL-002,2026-12-29 23:00,East,Interference,Warning,RSRP -89.0 dBm; SINR -7.5 dB,"Investigate interference, overlapping coverage and neighbour planning."
+CELL-003,2026-12-29 23:00,South,Congestion,Warning,PRB 91.3%; throughput 2.6 Mbps,"Review busy-hour traffic, scheduling and capacity."
+CELL-004,2026-12-29 23:00,West,Handover issue,Critical,HOSR 82.2% < 95%,Review neighbour relations and handover configuration.
+CELL-005,2026-12-29 23:00,Central,Radio link degradation,Critical,CDR 5.01%; RSRQ -18.0 dB,"Investigate radio quality, interference and coverage."
+CELL-006,2026-12-29 23:00,North,Site / telemetry outage,Critical,No sample for this expected reporting hour,"Check collection pipeline, backhaul and site power."
+CELL-027,2026-12-29 23:00,East,Poor coverage,Warning,RSRP -118.7 dBm < -110 dBm,"Inspect antenna tilt, coverage and RF path."
